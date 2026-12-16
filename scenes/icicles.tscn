@@ -14,7 +14,7 @@ size = Vector2(10, 200)
 script = ExtResource("1_kdpey")
 
 [node name="TopIcicle" type="StaticBody2D" parent="." unique_id=595696786]
-position = Vector2(0, -440)
+position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=999913043]
 texture = ExtResource("1_nj241")
@@ -23,7 +23,7 @@ texture = ExtResource("1_nj241")
 shape = SubResource("RectangleShape2D_1ujqu")
 
 [node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=200677779]
-position = Vector2(0, 440)
+position = Vector2(0, 310)
 
 [node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=661540813]
 texture = ExtResource("2_kdpey")
